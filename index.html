@@ -118,7 +118,7 @@ h3{font:700 1.1rem/1.25 var(--text)}
 .sticker:hover{transform:rotate(-3deg) scale(1.05)}
 .sticker small{font-size:.74rem;font-weight:600;line-height:1.2}
 .sticker b{font:600 1.02rem/1.15 var(--display);letter-spacing:-.04em;margin:3px 0}
-.sticker span{font:600 .95rem/1 var(--text);background:var(--ink);color:var(--cream);border-radius:99px;padding:5px 11px;justify-self:center}
+.sticker span{font:600 .95rem/1 var(--text);background:var(--ink);color:var(--cream);border-radius:99px;padding:5px 11px;justify-self:center;white-space:nowrap}
 
 /* ───────── почему мы ───────── */
 .why{padding:30px 0 90px}
@@ -358,6 +358,8 @@ dialog::backdrop{background:rgba(13,18,22,.55);backdrop-filter:blur(4px)}
   .hero{padding:118px 0 80px}
   .hero-stage{min-height:340px}
   .sticker{width:132px}
+  .sticker small{font-size:.64rem}
+  .sticker span{font-size:.76rem;padding:4px 8px}
   .why{padding-bottom:64px}
   .why-list{grid-template-columns:1fr}
   .section{padding-bottom:72px}
@@ -426,7 +428,7 @@ dialog::backdrop{background:rgba(13,18,22,.55);backdrop-filter:blur(4px)}
         <a class="sticker" href="#enroll" data-pick="program:group">
           <small>Супер предложение</small>
           <b>Групповые<br>уроки</b>
-          <span>старт 03.11</span>
+          <span>начало в ноябре</span>
         </a>
       </div>
     </div>
